@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RR Workout Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>💪 RR Workout Tracker</h1>
+
+<div class="card">
+<h2>Today's Progress</h2>
+<p id="streak">🔥 Streak: 1 Day</p>
+<p>💧 Water: <input id="water" type="number" placeholder="Litres"></p>
+<p>⚖️ Weight: <input id="weight" type="number" placeholder="Kg"></p>
+</div>
+
+<div class="card">
+<h2>Add Workout</h2>
+<input id="exercise" placeholder="Exercise Name">
+<input id="sets" type="number" placeholder="Sets">
+<input id="reps" type="number" placeholder="Reps">
+<button onclick="saveWorkout()">Save Workout</button>
+</div>
+
+<div class="card">
+<h2>Workout History</h2>
+<ul id="list"></ul>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
